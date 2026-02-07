@@ -1,0 +1,12 @@
+{
+  "@@locale": "en",
+  "appName": "Platinum",
+  "registrationSuccessful": "Registration successful",
+  "languageName": "English",
+  "switchTheme": "Switch theme",
+  "retry": "Retry",
+  "defaultErrorMessage": "Something went wrong",
+  "noItemsFoundMessage": "No items found"
+}
+
+
